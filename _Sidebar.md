@@ -2,6 +2,7 @@
 
 * [ezTrack](https://github.com/DeniseCaiLab/ezTrack)
 * [Cell Counting](https://github.com/ZachPenn/CellCounting)
+* [Sleep Scoring](https://github.com/ZachPenn/SleepScorer)
 
 **Protocols**
 
