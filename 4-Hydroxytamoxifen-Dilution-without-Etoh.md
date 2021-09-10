@@ -13,7 +13,7 @@ To make desired volume (e.g. 1 mL), multiply desired volume by 0.0842 (1mL x .08
 ### Working Solution:
   
 4-OHT (2 mg/mL in 5% DMSO, 2% Tween80): To make a 1mL of this solution, 950uL of Solution B to 50 ul 4-OHT stock.  It will drop out of solution.  Vortex immediately until clear.  Will take about 30-60 seconds.  USE WITHIN 1 HOUR!!!
-Injecting at 10mL/kg will provide a dose of 20 mg/kg.  Can inject at 20ml/kg to give 40mg/kg dose.  
+Injecting at 10mL/kg will provide a dose of 20 mg/kg.  Can inject at 20ml/kg to give 40mg/kg dose, or alternatively, use 10% DMSO/4% Tween and keep volume at 10 mL/kg.  
 
 **Important notes:**  
 *Make this within a half hour of injecting*  
