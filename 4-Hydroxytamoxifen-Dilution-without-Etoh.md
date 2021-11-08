@@ -7,7 +7,7 @@ This protocol is used for the dilution of 4-hydroxytamoxifen (Sigma H6278) witho
 To make 10 mL of 2.1% Tween-80 in saline.  Add 210 uL to 9.79 mL saline.  Vortex vigorously.
 
 **Tween80 Solution B, for 40 mg/kg injection (4.2% Tween80):**
-To make 10 mL of 4.1% Tween-80 in saline.  Add 420 uL to 9.58 mL saline.  Vortex vigorously.
+To make 10 mL of 4.2% Tween-80 in saline.  Add 420 uL to 9.58 mL saline.  Vortex vigorously.
 
 ## Working Solutions:
 
