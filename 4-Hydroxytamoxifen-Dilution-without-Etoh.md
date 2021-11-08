@@ -15,7 +15,7 @@ To make 10 mL of 4.2% Tween-80 in saline.  Add 420 uL to 9.58 mL saline.  Vortex
 To make a 1mL of this solution, add 950uL of Solution A to 50 ul 4-OHT stock.  It will drop out of solution.  Vortex immediately until clear.  May take about 10-30 seconds. Injecting at 10mL/kg will provide a dose of 20 mg/kg.  
 
 #### 4 mg/mL, for 40 mg/kg injection   
-To make a 0.5mL of this solution, add 450uL of Solution B to 50 ul 4-OHT stock.  It will drop out of solution.  Vortex immediately until clear.  May take about 10-30 seconds. Injecting at 10mL/kg will provide a dose of 20 mg/kg.  
+To make a 0.5mL of this solution, add 450uL of Solution B to 50 ul 4-OHT stock.  It will drop out of solution.  Vortex immediately until clear.  May take about 10-30 seconds. Injecting at 10mL/kg will provide a dose of 40 mg/kg.  
 
 **Important notes:**  
 *Make working solutions within a half hour of injecting*  
