@@ -2,7 +2,7 @@ This protocol uses a combination of a conjugated GFP-primary antibody coupled wi
 
 # Reagents
 **Primary antibody:** Rabbit Anti-GFP, AlexaFluor 488 conjugate (Fisher A21311)  
-**Secondary antibody:** Goat Anti-Rabbit AlexaFluor 488 (ThermoFisher, A11078)  
+**Secondary antibody:** Goat Anti-Rabbit AlexaFluor 488 (ThermoFisher, A11008)  
 **Blocking solution:** 3% normal goat serum, 0.3% Triton X-100, in PBS.  For serum, the less expensive non-sterile stuff is fine  
 
 # Protocol
